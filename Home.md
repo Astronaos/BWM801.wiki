@@ -12,13 +12,13 @@ EngineMk1 is a basic, cross-platform, multi-threaded engine for game or software
 * TCP/IP sockets
 * Built in routines for drawing a hex map
 * 2-D and 3-D graphics using OpenGL
+* LGPL license: you are free to use this engine in your software and sell your software without releasing all source code in the public domain.
 
 Future capabilites will include:
 * Sound
 * Ability to define user specified threads
 * Enhanced/automated click/button processing within panes
 * Collision detection
+* RPM for installing engine
 
-See the [[FAQ]] for additional information.
-See the [[Reference]] for API information.
-See the [[Tutorial]] for an introduction to the engine.
+See the [[FAQ]] for additional information, [[Reference]] for API information, [[Tutorial]] for an introduction to the engine, and [[Building & Installation|build-inst]] for instructions on building and installing the engine.
