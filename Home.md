@@ -21,4 +21,4 @@ Future capabilites will include:
 * Collision detection
 * RPM for installing engine
 
-See the [[FAQ]] for additional information, [[Reference]] for API information, [[Tutorial]] for an introduction to the engine, and [[Building & Installation|build-inst]] for instructions on building and installing the engine.
+See the [[FAQ]] for additional information, [[Reference]] for API information, [[Tutorial]] for an introduction to the engine, and [[Building & Installation]] for instructions on building and installing the engine.
