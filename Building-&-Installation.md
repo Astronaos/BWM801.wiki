@@ -17,6 +17,8 @@
 
 4. The library (`libEngineMk1.a`) will be created in the `/lib` directory
 
+5. For ease of use, add `path_to_EngineMk1/include` to your C_INCLUDE_PATH and CPLUS_INCLUDE_PATH environment variables, and `path_to_EngineMk1/lib` to LIBRARY_PATH and LD_LIBRARY_PATH
+
 # Windows
 
 1. Get the latest version of the Engine from github
