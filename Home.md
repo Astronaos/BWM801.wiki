@@ -19,6 +19,7 @@ Future capabilites will include:
 * Ability to define user specified threads
 * Enhanced/automated click/button processing within panes
 * Collision detection
+* Physics engine
 * RPM for installing engine
 
 See the [[FAQ]] for additional information, [[Reference]] for API information, [[Tutorial]] for an introduction to the engine, and [[Building & Installation]] for instructions on building and installing the engine.
