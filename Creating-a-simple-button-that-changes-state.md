@@ -4,7 +4,7 @@ There are two parts to creating a button: defining the button for the user inter
 
 1. Define a new ID named `TEST_BUTTON` for the button.  This may be done using a #define with a unique value, an enum, or just a variable with a unique integer.  The `button_id` enum defined in Template.hpp is a convenient place to do this.
 
-2. Add the new button to the button map ((`m_mMain_Pane_Buttons`) for the main pane.  This is typically done in the `gfx_reshape` function in the `gfx` source file.  You will need to specify a button shape (right now `ELLIPSE` and `RECTANGLE` are the two possible shapes, position, size, and the ID (`TEST_BUTTON`).  The map uses the ID as the key.
+2. Add the new button to the button map (`m_mMain_Pane_Buttons`) for the main pane.  This is typically done in the `gfx_reshape` function in the `gfx` source file.  You will need to specify a button shape (right now `ELLIPSE` and `RECTANGLE` are the two possible shapes, position, size, and the ID (`TEST_BUTTON`).  The map uses the ID as the key.
 
 ## Graphics
 
